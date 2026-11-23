@@ -1,0 +1,122 @@
+/* Fstudio.ia · Design tokens (fuente única). Ver docs/f7/DESIGN_SYSTEM.md
+   Fuentes auto-alojadas (OFL, ver /static/fonts/OFL.txt). Sin CDN. */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* ── Superficies (negro cálido con sesgo ciruela) ── */
+  --s-background: #0d0b0f;
+  --s-panel: #141117;
+  --s-elevated: #1b171f;
+  --s-floating: #231e28;
+  --s-overlay: rgba(6, 4, 8, .72);
+  --s-inset: #0a080c;
+  --s-hover: rgba(241, 235, 228, .04);
+  --s-press: rgba(241, 235, 228, .07);
+
+  /* Líneas */
+  --line-subtle: #221d26;
+  --line: #2c2631;
+  --line-strong: #3e3644;
+
+  /* ── Texto ── */
+  --t-primary: #f2ece5;
+  --t-secondary: #bdb3ac;
+  --t-muted: #8f858b;   /* AA ≥4,5:1 también sobre --s-floating (QA final) */
+  --t-disabled: #5b535a;
+  --t-inverse: #1c1306;
+
+  /* ── Acento mango (única tinta de marca) ── */
+  --mango: #ebb26b;
+  --mango-strong: #f5c785;
+  --mango-deep: #b77a35;
+  --mango-ink: #1c1306;
+  --mango-soft: rgba(235, 178, 107, .12);
+  --mango-line: rgba(235, 178, 107, .38);
+
+  /* ── Estados (siempre con icono + etiqueta + forma) ── */
+  --st-success: #95c49a;     --st-success-soft: rgba(149, 196, 154, .12);
+  --st-warning: #e9b45f;     --st-warning-soft: rgba(233, 180, 95, .13);
+  --st-error: #e5735f;       --st-error-soft: rgba(229, 115, 95, .13);
+  --st-info: #9db6c8;        --st-info-soft: rgba(157, 182, 200, .12);
+  --st-unknown: #918a99;     --st-unknown-soft: rgba(145, 138, 153, .10);
+  --st-hypothesis: #c9a6d8;  --st-hypothesis-soft: rgba(201, 166, 216, .10);
+  --st-simulated: #8fbab2;   --st-simulated-soft: rgba(143, 186, 178, .12);
+  --st-actual: #a9d4ac;      --st-actual-soft: rgba(169, 212, 172, .14);
+  --st-estimated: #dcc08f;   --st-estimated-soft: rgba(220, 192, 143, .10);
+
+  /* ── Tipografía ── */
+  --f-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI Variable Display", system-ui, sans-serif;
+  --f-body: "Instrument Sans", "Segoe UI Variable Text", "Helvetica Neue", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --fs-display: clamp(2.1rem, 1.4rem + 2.2vw, 3.25rem);
+  --fs-h1: clamp(1.6rem, 1.25rem + 1.1vw, 2.15rem);
+  --fs-h2: 1.3rem;
+  --fs-h3: 1.02rem;
+  --fs-body: .9375rem;
+  --fs-small: .8125rem;
+  --fs-micro: .6875rem;
+  --fs-numeric-xl: clamp(2rem, 1.5rem + 1.6vw, 2.75rem);
+  --fs-numeric-l: 1.6rem;
+  --fs-numeric-m: 1.15rem;
+  --fs-mono: .78rem;
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.3;
+  --lh-body: 1.55;
+  --tracking-display: -.022em;
+  --tracking-micro: .11em;
+
+  /* ── Espacio (base 4) ── */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px;
+  --sp-6: 24px; --sp-7: 32px; --sp-8: 40px; --sp-9: 56px; --sp-10: 72px;
+  --gutter: clamp(16px, 2.6vw, 40px);
+
+  /* ── Radios ── */
+  --r-xs: 4px; --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px; --r-pill: 999px;
+
+  /* ── Elevación ── */
+  --sh-1: 0 1px 0 rgba(255, 255, 255, .025) inset, 0 1px 2px rgba(0, 0, 0, .35);
+  --sh-2: 0 1px 0 rgba(255, 255, 255, .03) inset, 0 8px 24px -8px rgba(0, 0, 0, .55);
+  --sh-3: 0 1px 0 rgba(255, 255, 255, .04) inset, 0 24px 60px -12px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .03);
+  --ring: 0 0 0 2px var(--s-background), 0 0 0 4px var(--mango);
+
+  /* ── Motion (120–220 ms, solo por propiedad) ── */
+  --dur-1: 120ms; --dur-2: 160ms; --dur-3: 220ms;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-inout: cubic-bezier(.6, 0, .3, 1);
+
+  /* ── Layout ── */
+  --rail-w: 236px;
+  --guide-w: 400px;
+  --header-h: 60px;
+  --bottom-h: 68px;
+  --content-max: 1480px;
+  --z-header: 20; --z-rail: 25; --z-drawer: 40; --z-modal: 50; --z-palette: 60; --z-toast: 70; --z-tip: 80;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; }
+}
